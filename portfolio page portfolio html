@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mashruta Islam | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container navbar">
+            <h2 class="logo">
+                <img src="https://i.pinimg.com/736x/ee/9f/83/ee9f835341d84931ac2e19bb011ad241.jpg">
+            </h2>
+
+            <nav>
+                <a href="portfolio.html">Home</a>
+                <a href="aboutpage.html">About</a>
+                <a href="portfoliopage.html">Portfolio</a>
+                <a href="projectpage.html">Service</a>
+                <a href="contactpage.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+<!-- Page Title Section -->
+<section class="pagetitlea">
+
+    <div class="page-titlea">
+        <img src="https://i.pinimg.com/736x/b2/cf/e4/b2cfe45726d0f942bfb1c2adbadfba66.jpg">
+
+        <h1>Portfolio</h1>
+        <p>Home / Portfolio</p>
+    </div>
+
+
+<!-- Personal Information -->
+<section class="section" id="personal-info">
+    <div class="container">
+
+        <h2 class="section-title">Personal Information</h2>
+
+        <div class="personal-info">
+
+            <p><strong>Name:</strong> Mashruta Islam</p>
+            <p><strong>Age:</strong> 67</p>
+            <p><strong>Location:</strong> Dhaka, Bangladesh</p>
+            <p><strong>Email:</strong> mashrutanoirita007@gmail.com</p>
+            <p><strong>Education:</strong> A-Level</p>
+            <p><strong>Nationality:</strong> Bangladeshi</p>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Education Information -->
+<section class="section" id="education">
+    <div class="container">
+
+        <h2 class="section-title">My Education</h2>
+
+        <div class="education-container">
+            <div class="education">
+                <h4>O-Level</h4>
+                <p>Apple Tree / Academia</p>
+                <p>Passing Year: 2024</p>
+            </div>
+
+            <div class="education">
+                <h4>A-Level</h4>
+                <p>Academia</p>
+                <p>Passing Year: 2026</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Special Skills -->
+<section class="section" id="special-skills">
+    <div class="container">
+
+        <h2 class="section-title">My Special Skills</h2>
+
+        <div class="special-skill">
+
+            <div class="skill">
+              <img src="https://i.pinimg.com/736x/0c/10/bc/0c10bcffc58a2809e57ca155bf848ce3.jpg">
+                <h4>Communication</h4>
+            </div>
+
+            <div class="skill">
+                <img src="https://i.pinimg.com/1200x/ed/2b/3d/ed2b3d3f6c1f0b3926ff4ea7ca82453d.jpg">
+                <h4>Creative Thinking</h4>
+            </div>
+
+
+            <div class="skill">
+                 <img src="https://i.pinimg.com/736x/31/a7/41/31a74150aba0b904a1b047ca2c55b5c0.jpg">
+                <h4>Teamwork</h4>
+            </div>
+
+            <div class="skill">
+                 <img src="https://i.pinimg.com/1200x/93/ff/cd/93ffcd2d88c3cab00eb2e5dd8ed0a87c.jpg">
+                <h4>Time Management</h4>
+            </div>
+
+            <div class="skill">
+                 <img src="https://i.pinimg.com/736x/3c/51/83/3c5183510e69367decf109abb37348de.jpg">
+                <h4>Quick Learning</h4>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Training Information -->
+<section class="section" id="training">
+    <div class="container">
+
+        <h2 class="section-title">My Training</h2>
+
+        <div class="training-container">
+
+            <div class="training">
+                 <img src="https://i.pinimg.com/736x/3e/3c/09/3e3c09573add642c1692bb1b60c87fd4.jpg">
+                <h4>Web Development</h4>
+                <p>HTML, CSS and Bootstrap</p>
+            </div>
+
+            <div class="training">
+                 <img src="https://i.pinimg.com/736x/33/da/b0/33dab063dc94e546e07a5121f66df104.jpg">
+                <h4>Graphic Design</h4>
+                <p>Canva, Photoshop and Illustrator</p>
+            </div>
+
+            <div class="training">
+                 <img src="https://i.pinimg.com/736x/36/8a/03/368a039336dbf8ffad3feda4741be8de.jpg">
+                <h4>Digital Marketing</h4>
+                <p>Basic Digital Marketing Skills</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+
+<!-- Working Experience -->
+<section class="section" id="experience">
+    <div class="container">
+
+        <h2 class="section-title">Working Experience</h2>
+
+        <p class="experience-subtitle">
+            My professional working journey and experience
+        </p>
+
+        <div class="experience-container">
+
+            <div class="experience">
+                <h4>Digital Marketing</h4>
+                <h5>Present</h5>
+                <p>
+                    Teaching students and helping them
+                    
+                </p>
+            </div>
+
+            <div class="experience">
+                <h4>Web Development</h4>
+                <h5>Personal Projects</h5>
+                <p>
+                    Creating simple websites using HTML,
+                    CSS and Bootstrap.
+                </p>
+            </div>
+
+            <div class="experience">
+                <h4>Graphic Design</h4>
+                <h5>Personal Projects</h5>
+                <p>
+                    Creating designs using Canva
+                    and Photoshop.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Contact Section -->
+<section id="contact">
+
+    <div class="contact-container">
+
+        <!-- Logo -->
+        <div class="contact-logo">
+           <img src="https://i.pinimg.com/736x/ee/9f/83/ee9f835341d84931ac2e19bb011ad241.jpg">
+            
+        </div>
+
+        <!-- Contact Information -->
+        <div class="contact-details">
+            <p><i class="fa-solid fa-phone"></i> +880 1575699890</p>
+            <p><i class="fa-solid fa-envelope"></i> your@email.com</p>
+
+            <div class="social-links">
+                <a href="mailto:info@silverHawk.com" target="_blank">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="mailto:info@silverHawk.com" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="mailto:info@silverHawk.com" target="_blank">
+                    <i class="fa-brands fa-twitter"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="contact-links">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <!-- Location -->
+        <div class="contact-location">
+            <h3>My Location</h3>
+            <p>Dhaka, Bangladesh</p>
+            <p>Available for creative projects</p>
+        </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="copyright">
+        <p>© 2026 Mashruta Islam. All Rights Reserved.</p>
+    </div>
+
+</section>
+
+
+</body>
+</html>
